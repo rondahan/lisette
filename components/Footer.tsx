@@ -31,7 +31,7 @@ const TikTokIcon = () => (
 const SocialLink: React.FC<{ href: string; label: string; icon: React.ReactNode }> = ({ href, label, icon }) => (
   <a 
     href={href} 
-    className="flex items-center gap-2 text-[10px] uppercase tracking-widest text-gray-400 hover:text-black transition-all duration-300 group"
+    className="flex items-center gap-2 text-xs tracking-wider text-gray-500 hover:text-black transition-all duration-300 group"
   >
     <span className="opacity-70 group-hover:opacity-100 group-hover:scale-110 transition-all duration-300">
       {icon}
@@ -48,19 +48,19 @@ const Footer: React.FC<FooterProps> = ({ language }) => {
   const isHebrew = language === 'he';
 
   return (
-    <footer id="contact" className="bg-white border-t border-gray-100 py-24 px-6 md:px-12">
-      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
-        <div className="md:col-span-1">
+    <footer id="contact" className="bg-white border-t border-gray-100 py-12 md:py-24 px-6 md:px-12">
+      <div className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-10 md:gap-12">
+        <div className="col-span-2 md:col-span-1">
           <h2 className="text-2xl serif tracking-widest uppercase mb-6">Lisette</h2>
-          <p className="text-xs text-gray-400 leading-loose tracking-wider uppercase">
+          <p className="text-sm text-gray-600 leading-loose">
             {isHebrew ? (
               <>
-                תל אביב / לונדון / פריז<br />
+                סטודיו בתל אביב · בתיאום מראש<br />
                 info@lisettehautecouture.com
               </>
             ) : (
               <>
-                London / Paris / New York<br />
+                Tel Aviv studio · By appointment<br />
                 info@lisettehautecouture.com
               </>
             )}
@@ -68,10 +68,10 @@ const Footer: React.FC<FooterProps> = ({ language }) => {
         </div>
 
         <div>
-          <h4 className="text-[11px] uppercase tracking-[0.3em] font-bold mb-6">
+          <h4 className="text-sm font-bold mb-6">
             {isHebrew ? 'פנייה' : 'Inquiry'}
           </h4>
-          <ul className="space-y-4 text-xs tracking-wider text-gray-500 uppercase">
+          <ul className="space-y-4 text-sm text-gray-600">
             <li>
               <a href="#" className="hover:text-black transition-colors">
                 {isHebrew ? 'תיאום פגישת כלה' : 'Bridal Consultation'}
@@ -91,10 +91,10 @@ const Footer: React.FC<FooterProps> = ({ language }) => {
         </div>
 
         <div>
-          <h4 className="text-[11px] uppercase tracking-[0.3em] font-bold mb-6">
+          <h4 className="text-sm font-bold mb-6">
             {isHebrew ? 'לגלות' : 'Explore'}
           </h4>
-          <ul className="space-y-4 text-xs tracking-wider text-gray-500 uppercase">
+          <ul className="space-y-4 text-sm text-gray-600">
             <li>
               <a href="#collections" className="hover:text-black transition-colors">
                 {isHebrew ? 'קולקציות' : 'Collections'}
@@ -113,11 +113,11 @@ const Footer: React.FC<FooterProps> = ({ language }) => {
           </ul>
         </div>
 
-        <div>
-          <h4 className="text-[11px] uppercase tracking-[0.3em] font-bold mb-6">
+        <div className="col-span-2 md:col-span-1">
+          <h4 className="text-sm font-bold mb-6">
             {isHebrew ? 'הצטרפו אלינו' : 'Join Us'}
           </h4>
-          <p className="text-xs text-gray-500 mb-6 uppercase tracking-widest leading-relaxed">
+          <p className="text-sm text-gray-600 mb-6 leading-relaxed">
             {isHebrew
               ? 'קבלו עדכון על תצוגות פרטיות והשקות חדשות.'
               : 'Receive updates on our private viewings and new releases.'}
@@ -126,18 +126,18 @@ const Footer: React.FC<FooterProps> = ({ language }) => {
             <input 
               type="email" 
               placeholder={isHebrew ? 'אימייל' : 'Email'} 
-              className="w-full border-b border-gray-300 py-2 focus:outline-none focus:border-black text-xs font-light"
+              className="w-full border-b border-gray-300 py-2 focus:outline-none focus:border-black text-sm"
             />
           </div>
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto mt-24 pt-8 border-t border-gray-50 flex flex-col md:flex-row justify-between items-center gap-8">
+      <div className="max-w-7xl mx-auto mt-12 md:mt-24 pt-8 border-t border-gray-50 flex flex-col md:flex-row justify-between items-center gap-6 md:gap-8">
         <div className="flex flex-col gap-2 items-center md:items-start text-center md:text-left">
-          <span className="text-[10px] uppercase tracking-widest text-gray-400">
+          <span className="text-xs text-gray-500">
             {isHebrew ? '© 2026 סטודיו Lisette' : '© 2026 Lisette Studio'}
           </span>
-          <div className="flex items-center gap-2 text-[10px] uppercase tracking-widest text-gray-500">
+          <div className="flex items-center gap-2 text-xs text-gray-500">
             <span>{isHebrew ? 'נבנה ע״י RD' : 'Built by RD'}</span>
             <a 
               href="https://ron-site.vercel.app" 
@@ -159,7 +159,7 @@ const Footer: React.FC<FooterProps> = ({ language }) => {
             label="TikTok"
             icon={<TikTokIcon />}
           />
-          <a href="#" className="text-[10px] uppercase tracking-widest text-gray-400 hover:text-black transition-colors">
+          <a href="#" className="text-xs tracking-wider text-gray-500 hover:text-black transition-colors">
             Vogue Runway
           </a>
         </div>
