@@ -7,7 +7,7 @@ import { NAV_ITEMS, NAV_ITEMS_HE } from './constants';
 import type { Language } from './types';
 
 function App() {
-  const [language, setLanguage] = useState<Language>('he');
+  const [language, setLanguage] = useState<Language>('en');
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const isHebrew = language === 'he';
   const navItems = isHebrew ? NAV_ITEMS_HE : NAV_ITEMS;
