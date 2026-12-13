@@ -10,7 +10,7 @@ const Hero: React.FC<HeroProps> = ({ language }) => {
   const isHebrew = language === 'he';
 
   return (
-    <section className="relative h-[60svh] md:h-screen w-full overflow-hidden">
+    <section className="relative h-[75svh] md:h-screen w-full overflow-hidden">
       <div className="absolute inset-0">
         <img 
           src="https://images.unsplash.com/photo-1537832816519-689ad163238b?auto=format&fit=crop&q=80&w=1800" 
