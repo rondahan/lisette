@@ -18,26 +18,6 @@ const Navbar: React.FC<NavbarProps> = ({
 }) => {
   const navItems = language === 'he' ? NAV_ITEMS_HE : NAV_ITEMS;
 
-  const LangToggle = () => (
-    <div className="flex items-center gap-2 text-[10px] tracking-[0.25em]">
-      <button
-        type="button"
-        onClick={() => onLanguageChange('en')}
-        className={`hover:opacity-60 transition-opacity ${language === 'en' ? 'font-semibold' : 'opacity-50'}`}
-      >
-        EN
-      </button>
-      <span className="opacity-40">/</span>
-      <button
-        type="button"
-        onClick={() => onLanguageChange('he')}
-        className={`hover:opacity-60 transition-opacity ${language === 'he' ? 'font-semibold' : 'opacity-50'}`}
-      >
-        HE
-      </button>
-    </div>
-  );
-
   return (
     <nav 
       className="fixed top-0 left-0 w-full z-50 bg-white/90 backdrop-blur-md shadow-sm px-6 md:px-12 py-4 flex justify-between items-center"
@@ -47,7 +27,7 @@ const Navbar: React.FC<NavbarProps> = ({
           <a 
             key={item.label} 
             href={item.href} 
-            className="text-[11px] uppercase tracking-[0.2em] font-medium hover:opacity-50 transition-opacity"
+            className="text-[15px] font-medium hover:opacity-50 transition-opacity"
           >
             {item.label}
           </a>
@@ -63,12 +43,28 @@ const Navbar: React.FC<NavbarProps> = ({
           <a 
             key={item.label} 
             href={item.href} 
-            className="text-[11px] uppercase tracking-[0.2em] font-medium hover:opacity-50 transition-opacity"
+            className="text-[15px] font-medium hover:opacity-50 transition-opacity"
           >
             {item.label}
           </a>
         ))}
-        <LangToggle />
+        <div className="flex items-center text-sm">
+          <button
+            type="button"
+            onClick={() => onLanguageChange('he')}
+            className={`hover:opacity-60 transition-opacity ${language === 'he' ? 'font-semibold' : 'opacity-50'}`}
+          >
+            עברית
+          </button>
+          <span className="mx-2 opacity-40">/</span>
+          <button
+            type="button"
+            onClick={() => onLanguageChange('en')}
+            className={`hover:opacity-60 transition-opacity ${language === 'en' ? 'font-semibold' : 'opacity-50'}`}
+          >
+            English
+          </button>
+        </div>
       </div>
 
       {/* Mobile Toggle */}
